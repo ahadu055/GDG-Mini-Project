@@ -1,0 +1,38 @@
+body{
+    margin: 0;
+    background: linear-gradient(to right, #0d0d0e, #609da0 );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    animation: fadeIn 1.5s ease-in;
+}
+button{
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(96, 96, 201);
+    color: white;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+button:hover{
+    transform: scale(1.2);
+    background-color: #07f;
+}
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
